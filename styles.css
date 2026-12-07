@@ -2110,6 +2110,30 @@ a.value:hover {
 .pub-accent-teal   { background: #0d9488; }
 .pub-accent-amber  { background: #b45309; }
 
+.publication-image-link {
+    display: block;
+    overflow: hidden;
+}
+.publication-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: opacity 0.25s ease;
+}
+.publication-image-link:hover .publication-image {
+    opacity: 0.85;
+}
+
+.publication-link-btn.pub-btn-amber {
+    color: #d97706;
+    border-color: #d97706;
+    background-color: rgba(217, 119, 6, 0.08);
+}
+.publication-link-btn.pub-btn-amber:hover {
+    background-color: #d97706;
+    color: #fff;
+}
+
 .publication-type.pub-type-amber {
     color: #d97706;
     border-color: #d97706;
