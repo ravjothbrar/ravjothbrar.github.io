@@ -15,7 +15,7 @@ Zenodo: https://zenodo.org/records/20798155
 
 - Neural interpretability in epilepsy — Zenodo preprint: https://zenodo.org/records/20798155
 - "Is AI Closer to God than Humanity?" — 100th article, Haberdashers' Occasional Papers Series: https://www.habselstree.org.uk/boys/wp-content/uploads/sites/2/2026/06/OP-100-Brar-AI-and-God-.pdf
-- "Designing AI from a Sikh's Perspective: Using Religion as a Moral Framework to Guide AI Regulation" (pending publication)
+- "Designing AI from a Sikh's Perspective: Incorporating Four Key Tenets of Sikhism into AI Regulatory Principles" — AI and Faith (Dec 2026): https://aiandfaith.org/insights/sikhism-into-ai-regulatory-principles/
 
 ## Projects
 
