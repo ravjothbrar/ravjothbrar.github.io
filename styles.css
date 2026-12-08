@@ -2120,6 +2120,11 @@ a.value:hover {
     height: auto;
     transition: opacity 0.25s ease;
 }
+.publication-image-link--doc {
+    max-width: 420px;
+    margin: 0 auto;
+    border: 1px solid var(--border-color);
+}
 .publication-image-link:hover .publication-image {
     opacity: 0.85;
 }
