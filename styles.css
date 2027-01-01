@@ -390,11 +390,9 @@ body {
     display: flex;
     flex-direction: row;
     align-items: center;
-    justify-content: space-between;
+    justify-content: space-around;
     width: 100%;
     gap: 40px;
-    margin-left: -280px;
-    margin-right: -40px;
 }
 
 .hero-left {
@@ -2399,18 +2397,21 @@ a.value:hover {
 
     .main-content {
         margin-left: 0;
-        padding: 100px 30px 40px;
+        padding: calc(var(--nav-height, 80px) + 20px) 30px 40px;
     }
 
     .corner {
         display: none;
     }
 
+    /* Start from the top so tall hero content never overflows up under the fixed nav */
+    .hero-section {
+        justify-content: flex-start;
+    }
+
     .hero-content {
         flex-direction: column;
         align-items: center;
-        margin-left: 0;
-        margin-right: 0;
     }
 
     .hero-left {

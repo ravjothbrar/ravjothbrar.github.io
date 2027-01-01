@@ -43,6 +43,14 @@ document.addEventListener('DOMContentLoaded', function() {
     const mobileNavToggle = document.getElementById('mobileNavToggle');
     const mainContent = document.querySelector('.main-content');
 
+    // On small screens the nav is a fixed top bar whose height depends on how
+    // its links wrap; expose that height so content starts below it
+    if (sideNav && 'ResizeObserver' in window) {
+        new ResizeObserver(() => {
+            document.documentElement.style.setProperty('--nav-height', sideNav.offsetHeight + 'px');
+        }).observe(sideNav);
+    }
+
     function isMobilePhone() {
         return window.innerWidth <= 480;
     }
