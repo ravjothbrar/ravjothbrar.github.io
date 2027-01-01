@@ -23,6 +23,7 @@ Zenodo: https://zenodo.org/records/20798155
 
 ## Blog Articles
 
+- My Top 7 AI Predictions for 2027 (1 Jan 2027): https://ravjothbrar.com/blog/ai-predictions-2027.html
 - Claude's attempt at the Riemann Hypothesis (11 Aug 2026): https://ravjothbrar.com/blog/claude-riemann-hypothesis.html
 - Could a machine think and feel? (21 Jul 2026): https://ravjothbrar.com/blog/could-machine-think-feel.html
 - Beyond the Industrial Revolution: Why Superhuman AI is a Crisis of Priority (29 Jan 2026): https://ravjothbrar.com/blog/industrial-revolution-ai.html
