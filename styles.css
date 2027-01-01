@@ -2677,6 +2677,9 @@ a.value:hover {
 .bento-hero .bento-card-image {
     width: 55%;
     height: auto;
+    /* Centre the image vertically when the text column is taller */
+    display: flex;
+    align-items: center;
 }
 
 .bento-hero .bento-card-content {
